@@ -6,7 +6,7 @@
 
 • I am especially interested in software roles where strong engineering practices, thoughtful product design, and data-intensive systems come together. I enjoy collaborating across disciplines, building tools that make complex systems easier to use, and continuously expanding my technical perspective.
 
-<a href="https://drive.google.com/file/d/1O4tHCG0hqv_Mx3km8LWaxOcuJyruINYP/view?usp=sharing" target="_blank" rel="nofollow">
+<a href="https://drive.google.com/file/d/1mI26kz5baBHyCjUbGvATuHkntzAQ449m/view?usp=sharing" target="_blank" rel="nofollow">
   <img alt="Cem's CV" src="https://img.shields.io/badge/CV Download-333333?style=for-the-badge&logo=readthedocs&logoColor=white" />
 </a>
 
