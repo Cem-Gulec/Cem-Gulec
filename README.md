@@ -8,7 +8,7 @@ I am a Blue Card holder and based in Munich. I am open to relocation.
 
 • I am especially interested in software roles where strong engineering practices, thoughtful product design, and data-intensive systems come together. I enjoy collaborating across disciplines, building tools that make complex systems easier to use, and continuously expanding my technical perspective.
 
-<a href="https://drive.google.com/file/d/1_zf2dJJ_B1UnjkNkJ16wgH1evgANWv0A/view?usp=sharing" target="_blank" rel="nofollow">
+<a href="https://drive.google.com/file/d/1-Pv_8VGXadEMdzjZzd5Xp7JdKAGyomcS/view?usp=sharing" target="_blank" rel="nofollow">
   <img alt="Cem's CV" src="https://img.shields.io/badge/CV Download-333333?style=for-the-badge&logo=readthedocs&logoColor=white" />
 </a>
 
